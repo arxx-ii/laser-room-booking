@@ -1,0 +1,5 @@
+{
+  "name": "Laser Room Booking",
+  "description": "A monochrome, mobile-first booking system for laser lab equipment using Google Sheets as a backend.",
+  "requestFramePermissions": []
+}
